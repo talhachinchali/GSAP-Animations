@@ -1,0 +1,14 @@
+h1{
+    color:#fff,
+
+}
+  .light {
+    position: fixed;
+    inset: 0; /* full screen */
+    pointer-events: none;
+    z-index: 20;
+  background:radial-gradient(circle at 50% 50%,transparent 10%,rgba(0,0,0,0.95)20%);
+  
+  }
+  
+  
